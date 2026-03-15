@@ -1,0 +1,37 @@
+src/portals/admin/Analytics.tsx(1,1): error TS6133: 'useState' is declared but its value is never read.
+src/portals/admin/Analytics.tsx(2,1): error TS6133: 'motion' is declared but its value is never read.
+src/portals/admin/Analytics.tsx(3,84): error TS6133: 'LineChart' is declared but its value is never read.
+src/portals/admin/Analytics.tsx(4,65): error TS6133: 'Map' is declared but its value is never read.
+src/portals/admin/Analytics.tsx(78,48): error TS6133: 'entry' is declared but its value is never read.
+src/portals/admin/Compliance.tsx(1,1): error TS6133: 'useState' is declared but its value is never read.
+src/portals/admin/Financials.tsx(1,1): error TS6133: 'useState' is declared but its value is never read.
+src/portals/admin/Financials.tsx(3,27): error TS6133: 'BarChart' is declared but its value is never read.
+src/portals/admin/Financials.tsx(3,37): error TS6133: 'Bar' is declared but its value is never read.
+src/portals/admin/Financials.tsx(4,10): error TS6133: 'DollarSign' is declared but its value is never read.
+src/portals/admin/Financials.tsx(62,38): error TS2322: Type '(v: number) => [string, "Amount"]' is not assignable to type 'Formatter<number, "Amount"> & ((value: number, name: "Amount", item: Payload<number, "Amount">, index: number, payload: Payload<number, "Amount">[]) => ReactNode | [...])'.
+  Type '(v: number) => [string, "Amount"]' is not assignable to type 'Formatter<number, "Amount">'.
+    Types of parameters 'v' and 'value' are incompatible.
+      Type 'number | undefined' is not assignable to type 'number'.
+        Type 'undefined' is not assignable to type 'number'.
+src/portals/admin/Products.tsx(3,10): error TS6133: 'Package' is declared but its value is never read.
+src/portals/admin/Products.tsx(3,54): error TS6133: 'Trash2' is declared but its value is never read.
+src/portals/admin/Products.tsx(3,62): error TS6133: 'Tag' is declared but its value is never read.
+src/portals/admin/Products.tsx(3,67): error TS6133: 'Calendar' is declared but its value is never read.
+src/portals/admin/Products.tsx(5,16): error TS6133: 'CardHeader' is declared but its value is never read.
+src/portals/admin/Products.tsx(5,28): error TS6133: 'CardTitle' is declared but its value is never read.
+src/portals/admin/Products.tsx(13,11): error TS2339: Property 'title' does not exist on type 'TravelProduct'.
+src/portals/admin/Products.tsx(56,74): error TS2339: Property 'title' does not exist on type 'TravelProduct'.
+src/portals/admin/Products.tsx(62,50): error TS2339: Property 'days' does not exist on type 'TravelProduct'.
+src/portals/admin/Products.tsx(73,159): error TS2339: Property 'title' does not exist on type 'TravelProduct'.
+src/portals/admin/Products.tsx(80,46): error TS2339: Property 'includes' does not exist on type 'TravelProduct'.
+src/portals/admin/Products.tsx(80,72): error TS7006: Parameter 'inc' implicitly has an 'any' type.
+src/portals/admin/Products.tsx(80,77): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/portals/admin/Products.tsx(90,46): error TS2339: Property 'includes' does not exist on type 'TravelProduct'.
+src/portals/admin/Products.tsx(91,164): error TS2339: Property 'includes' does not exist on type 'TravelProduct'.
+src/portals/admin/Suppliers.tsx(3,69): error TS6133: 'Phone' is declared but its value is never read.
+src/portals/admin/Suppliers.tsx(3,90): error TS6133: 'ShieldCheck' is declared but its value is never read.
+src/portals/admin/Suppliers.tsx(5,16): error TS6133: 'CardHeader' is declared but its value is never read.
+src/portals/admin/Suppliers.tsx(5,28): error TS6133: 'CardTitle' is declared but its value is never read.
+src/portals/admin/Suppliers.tsx(14,11): error TS2339: Property 'category' does not exist on type 'Supplier'.
+src/portals/admin/Suppliers.tsx(22,136): error TS2339: Property 'category' does not exist on type 'Supplier'.
+src/portals/admin/Suppliers.tsx(63,76): error TS2339: Property 'category' does not exist on type 'Supplier'.
